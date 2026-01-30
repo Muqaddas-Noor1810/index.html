@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Landing Page</title>
+
+  <style>
+    /* RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+    }
+
+    /* NAVBAR */
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background-color: #f9f9f9;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      z-index: 1000;
+    }
+
+    nav {
+      max-width: 1100px;
+      margin: auto;
+      padding: 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-weight: bolder;
+      font-size: 40PX;
+      color: black;
+      font-family: serif;
+
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.6rem;
+    }
+
+    .nav-links a {
+      text-decoration: underline;
+      color: black;
+      transition: color 0.3s ease;
+      font-size: 17PX;
+      font-family: serif; 
+    }
+
+    .nav-links a:hover {
+      color: #1d12e4;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background-image: url(https://img.freepik.com/free-vector/gradient-hydrogen-background_23-2150058030.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 600px;
+    }
+
+    .hero h1 {
+      font-size: 2.7rem;
+      margin-bottom: 1rem;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+
+    .hero p {
+      margin-bottom: 2rem;
+      opacity: 0.8;
+      font-family: serif;
+      font-size: 1.3rem;
+      font-style: italic;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 0.79rem 2rem;
+      background-image: url(https://img.freepik.com/premium-vector/abstract-background-very-small-squares-pixels-blue-colors_444390-14314.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+      color: white;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+      font-family: SAserif;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+    /* FEATURES */
+    .features {
+      padding: 5rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .features h2 {
+      text-align: center;
+      margin-bottom: 3rem;
+      font-size: 2.7rem;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .feature {
+      padding: 2rem;
+      background: #f9f9f9;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+      background-image: url(https://img.freepik.com/free-vector/gradient-hydrogen-background_23-2150058030.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .feature:hover {
+      transform: translateY(-5px);
+    }
+
+    /* CTA */
+    .cta {
+      background: #4f46e5;
+      color: white;
+      text-align: center;
+      padding: 4rem 2rem;
+      background-image: url(https://img.freepik.com/free-vector/gradient-hydrogen-background_23-2150058030.jpg);
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .cta h2 {
+      margin-bottom: 1.5rem;
+      font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header>
+    <nav>
+      <div class="logo">MyProduct</div>
+      <div class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#features">Features</a>
+        <a href="#cta">Get Started</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <h1>Build Better Experiences</h1>
+      <p>A simple product that helps you launch faster and look better.</p>
+      <a href="#cta" class="btn">Get Started</a>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="features">
+    <h2>Features</h2>
+    <div class="feature-grid">
+      <div class="feature">
+        <U><B><i><h3>Fast Setup</h3></i></B></U>
+        <p><b>Get started in minutes with clean and simple tools.</b></p>
+      </div>
+      <div class="feature">
+        <u><b><i><h3>Responsive Design</h3></i></b></u>
+        <p><b>Looks great on desktop, tablet, and mobile.</b></p>
+      </div>
+      <div class="feature">
+        <u><b><i><h3>Modern UI</h3></i></b></u>
+        <p><b>Smooth animations and polished layouts.</b></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta" class="cta">
+    <h2>Ready to Get Started?</h2>
+    <a href="#" class="btn">Sign Up Now</a>
+  </section>
+
+</body>
+</html>
